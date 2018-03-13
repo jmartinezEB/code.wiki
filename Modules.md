@@ -31,5 +31,5 @@ composer require drupal/hacked
 composer require drupal/diff
 
 
-
+https://drupal.stackexchange.com/questions/246380/import-users-into-drupal-with-data-from-a-csv-file
 https://valuebound.com/resources/blog/how-to-migrate-users-from-a-csv-file-drupal-8
