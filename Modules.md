@@ -1,5 +1,4 @@
 
-`
 composer require drupal/admin_toolbar
 composer require drupal/admin_toolbar_tools
 composer require drupal/adminimal_admin_toolbar
@@ -30,5 +29,3 @@ composer require drupal/webform
 # Visualizar si se realizaron modificaciones a moduloes del sitio.
 composer require drupal/hacked
 composer require drupal/diff
-
-`
