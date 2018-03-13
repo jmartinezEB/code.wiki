@@ -29,3 +29,7 @@ composer require drupal/webform
 # Visualizar si se realizaron modificaciones a moduloes del sitio.
 composer require drupal/hacked
 composer require drupal/diff
+
+
+
+https://valuebound.com/resources/blog/how-to-migrate-users-from-a-csv-file-drupal-8
